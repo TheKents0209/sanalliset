@@ -127,7 +127,11 @@ It is built around the problems we hit running the shop. The screenshots use mad
 Six tabs, from unfulfilled to shipped. Orders update live on every open device through Supabase Realtime. An order's
 lines can be edited in place. A failed engraving can be recorded, so the ruined piece leaves stock.
 
-![Orders list: unfulfilled orders with their engraving text, colour, chain and discount code](images/admin-orders.png)
+The sidebar shows what to pack next. The pick list counts the blanks to take off the shelf for every order that is
+ready to engrave, split into bracelets and necklaces. Below it, the envelope count says how many envelopes of each
+size to get out, worked out from each order's pieces and gift bags. Both update live as orders come in.
+
+![Orders list: unfulfilled orders with their engraving text, colour, chain and discount code. Bottom left: the envelope count and the pick list](images/admin-orders.png)
 
 <img src="images/admin-order.png" alt="One order: customer, address, pickup point, and each line's engraving text, font, chain and stock status" width="620">
 
